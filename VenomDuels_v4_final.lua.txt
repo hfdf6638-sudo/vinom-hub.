@@ -1,3 +1,5 @@
+local a = tonumber("0x3E8")
+
 if not fireproximityprompt then
     fireproximityprompt = (getgenv and getgenv().fireproximityprompt)
         or (genv and genv().fireproximityprompt)
